@@ -1,0 +1,15 @@
+{
+  "files": {
+    "main.css": "/Syntecxhub_Expense_Tracker/static/css/main.165b059a.css",
+    "main.js": "/Syntecxhub_Expense_Tracker/static/js/main.1ca06cd7.js",
+    "static/js/453.cb9d4415.chunk.js": "/Syntecxhub_Expense_Tracker/static/js/453.cb9d4415.chunk.js",
+    "index.html": "/Syntecxhub_Expense_Tracker/index.html",
+    "main.165b059a.css.map": "/Syntecxhub_Expense_Tracker/static/css/main.165b059a.css.map",
+    "main.1ca06cd7.js.map": "/Syntecxhub_Expense_Tracker/static/js/main.1ca06cd7.js.map",
+    "453.cb9d4415.chunk.js.map": "/Syntecxhub_Expense_Tracker/static/js/453.cb9d4415.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.165b059a.css",
+    "static/js/main.1ca06cd7.js"
+  ]
+}
